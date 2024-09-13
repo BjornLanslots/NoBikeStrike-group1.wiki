@@ -10,6 +10,6 @@ Case Selection: We decided to focus on cyclist-AV interactions. We strive to div
 
 Software Setup: We downloaded unity hub, the correct unity version, github and forked the original repository. We have managed to set up a common repository where we all can push and pull.
 
-Group Alignment: We have met each other, chatted about working styles and team work strategies and selected a weekly timeslot for general alignment
+Group Alignment: We have met each other, chatted about working styles and team work strategies and selected a weekly timeslot for general alignment. We have also agreed on a project name: "NoBikeStrike"
 
 ReadMe Files: We individually went through the ReadMe files to familiarize ourselves with Unity.
