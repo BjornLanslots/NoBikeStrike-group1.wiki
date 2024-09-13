@@ -8,7 +8,7 @@ Written on 0913
 
 Case Selection: We decided to focus on cyclist-AV interactions. We strive to dive deeper into how AVs should communicate their actions and their sensing status (e.g. cyclists spotted) to the cyclists. 
 
-Software Setup: We downloaded unity hub, the correct unity version, github and forked the original repository. We have not yet managed to commit changes and pull it on another computer.
+Software Setup: We downloaded unity hub, the correct unity version, github and forked the original repository. We have managed to set up a common repository where we all can push and pull.
 
 Group Alignment: We have met each other, chatted about working styles and team work strategies and selected a weekly timeslot for general alignment
 
