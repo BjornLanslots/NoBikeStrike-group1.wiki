@@ -1,0 +1,15 @@
+Written on 0913
+
+**Topics Week 1**
+- Case Selection: Focus 
+- Software Setup: Download, install and run unity with the github, test push & pull
+- Group Alignment & Get2Know
+- ReadMe Files
+
+Case Selection: We decided to focus on cyclist-AV interactions. We strive to dive deeper into how AVs should communicate their actions and their sensing status (e.g. cyclists spotted) to the cyclists. 
+
+Software Setup: We downloaded unity hub, the correct unity version, github and forked the original repository. We have not yet managed to commit changes and pull it on another computer.
+
+Group Alignment: We have met each other, chatted about working styles and team work strategies and selected a weekly timeslot for general alignment
+
+ReadMe Files: We individually went through the ReadMe files to familiarize ourselves with Unity.
