@@ -1,3 +1,16 @@
 Welcome to the PROJECTNAME-group1 wiki!
 
 Every Week will feature an individual page.
+
+<b id="docs-internal-guid-e66a4aa5-7fff-7c9f-f6f1-bb0f3f881e03" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
+WEEK | Topic | Objective until date | Tasks until date
+-- | -- | -- | --
+1 0913 | Human-Machine | Tech - SetUpCase Description |  
+2 0920 |   |   |  
+3 0927 |   |   |  
+4 1004 |   |   |  
+5 1011 |   |   |  
+6 1018 |   |   |  
+7 1025 | DEMO DAY |   |  
+
+</div></b>
