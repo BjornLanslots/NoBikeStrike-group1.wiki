@@ -1,4 +1,4 @@
-Welcome to the PROJECTNAME-group1 wiki!
+Welcome to the NoBikeStrike (Group 1) wiki!
 
 Every Week will feature an individual page.
 
