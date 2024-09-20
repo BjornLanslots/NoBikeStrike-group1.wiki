@@ -6,11 +6,11 @@ Every Week will feature an individual page.
 WEEK | In - Class Topic | Objective until date | Tasks until date
 -- | -- | -- | --
 1 [0913](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-1-NoBikeStrike) | Human-Machine | Tech - SetUpCase Description |  
-2 0920 |   |   |  
-3 0927 |   |   |  
-4 1004 |   |   |  
-5 1011 |   |   |  
-6 1018 |   |   |  
+2 0920 |   |  Create Driving Scenarios around mobility  |  
+3 0927 |   |  Momentum (no tutorium) |  
+4 1004 |   |  Safety and Security (introduce something gone wrong) |  
+5 1011 |   |  Apply Safety Measures to the car's behavior |  
+6 1018 |   |  Add other traffic of various types |  
 7 1025 | DEMO DAY |   |  
 
 </div></b>
