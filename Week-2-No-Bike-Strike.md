@@ -11,7 +11,7 @@ Add Bicycle to the Project:
 _Issue: Add script to make it moveable instead of static_
 * -> Add object to Unity (bright green make)
 * -> Make it appear on the map
-* -> How to make it move
+* -> How to make it move: (Idea: Chance visuals of the pedestrian class)
 * -> Which scripts need to be altered, and what could be copied from other classes
 
 Gain more experience in Unity:
