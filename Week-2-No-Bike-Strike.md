@@ -7,7 +7,7 @@ Written on 0920
 <br>
 
 
-- #Gain more experience in Unity:
+- Gain more experience in Unity:
 
 This week, we started familiarising ourselves with Unity. We explored the files in the project and how to start a game. We drove around the map as a driver and a passenger of an AV. We also tried out the multiplayer option, but we have some issues. Currently, only two people can connect with each other, and only one host is working. This is something to explore further next week.
 Also, the location for our scenario will be determined next week. We will see whether there is a fitting spot on the current map, or if we need to add things to the area to make the scenario more representable.
