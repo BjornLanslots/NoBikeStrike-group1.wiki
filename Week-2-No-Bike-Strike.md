@@ -6,22 +6,23 @@ Topics Week 2 NoBikeStrike
 * Gain more experience in Unity
 * Try host and client session
 
-Add Bicycle to the Project: Issue: Add script to make it moveable instead of static
--> Add object to Unity (bright green make)
--> Make it appear on the map
--> How to make it move
--> Which scripts need to be altered, and what could be copied from other classes
+Add Bicycle to the Project: 
+_Issue: Add script to make it moveable instead of static_
+* -> Add object to Unity (bright green make)
+* -> Make it appear on the map
+* -> How to make it move
+* -> Which scripts need to be altered, and what could be copied from other classes
 
-Gain more experience in Unity
--> Explore what scripts are needed for objects to move
--> Explore requirements for multi-player scenario
--> Explore area to determine location for future scenario
+Gain more experience in Unity:
+* -> Explore what scripts are needed for objects to move
+* -> Explore requirements for multi-player scenario
+* -> Explore area to determine location for future scenario
 
 
 Set Up Multi-Player Session
--> Tbd.
+* -> Tbd.
 
 
 Next Steps:
--> Create a scenario, what exactly happens, and what location: 
--> Make bicycle move
+* -> Create a scenario, what exactly happens, and what location: 
+* -> Make bicycle move
