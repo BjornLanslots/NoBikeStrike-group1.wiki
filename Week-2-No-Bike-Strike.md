@@ -1,7 +1,6 @@
 Written on 0920
 
-Topics Week 2 NoBikeStrike
-
+**Topics Week 2 NoBikeStrike**
 * Add Bicycle to Unity
 * Gain more experience in Unity
 * Try host and client session
