@@ -18,6 +18,7 @@ Gain more experience in Unity:
 * -> Explore what scripts are needed for objects to move
 * -> Explore requirements for multi-player scenario
 * -> Explore area to determine location for future scenario
+* -> "Space Bar" key is a better brake
 
 
 Set Up Multi-Player Session
