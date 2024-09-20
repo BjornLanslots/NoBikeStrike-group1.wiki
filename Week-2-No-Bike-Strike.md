@@ -21,7 +21,8 @@ Gain more experience in Unity:
 
 
 Set Up Multi-Player Session
-* -> Tbd.
+* -> Make sure everybody is in the same version
+* -> Use correct IP Address to join
 
 
 Next Steps:
