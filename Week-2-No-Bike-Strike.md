@@ -6,6 +6,8 @@ Topics Week 2 NoBikeStrike
 * Gain more experience in Unity
 * Try host and client session
 
+
+
 Add Bicycle to the Project: 
 _Issue: Add script to make it moveable instead of static_
 * -> Add object to Unity (bright green make)
