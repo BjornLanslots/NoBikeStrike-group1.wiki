@@ -6,3 +6,5 @@ Tasks:
 * - Make the bike move (look at which scripts do what)
 * - How to make the AV move with way points, how does the data logging work?
 
+
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/0f358c35-339a-4323-8b36-fe6aa197b24b">
