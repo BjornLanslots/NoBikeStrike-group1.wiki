@@ -7,6 +7,10 @@ Tasks:
 * - How to make the AV move with way points, how does the data logging work?
 * - Decide where the simulation takes place. Below is a picture with different locations for the parking lot and cycling path.
 
+<br>
+<br>
+
+
 * - Scenario Ideas*
 ![IMG_1984](https://github.com/user-attachments/assets/7a77fc83-8cfe-43ad-960c-4763d728cfeb)
 ![IMG_1985](https://github.com/user-attachments/assets/ac0e9130-3950-40f1-a2bb-ec823a989e8f)
