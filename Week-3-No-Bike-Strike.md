@@ -14,6 +14,7 @@ Tasks:
 ![IMG_1984](https://github.com/user-attachments/assets/7a77fc83-8cfe-43ad-960c-4763d728cfeb)
 > Arguments: Faster Speeds, bigger collision speeds
 <br>
+
 ![IMG_1985](https://github.com/user-attachments/assets/ac0e9130-3950-40f1-a2bb-ec823a989e8f)
 > Arguments: Lower speed scenarios, how are things done currently? -> Rear lights, lights on the floor
 <br>
