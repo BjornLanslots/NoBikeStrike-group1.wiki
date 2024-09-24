@@ -31,3 +31,4 @@ Figuring out rigidbody and capsule colliders to add to the bike to make it inter
 <br>
 
 KEY "E" & "Q" turn on vehicle indicators
+Adding 2D Objects to the Playable world (Bike lanes) works now. (2D Object > Sprite) -> Alex
