@@ -5,6 +5,8 @@ Tasks:
 * - Remove bullet points from Week 2 (-> Alex)
 * - Make the bike move (look at which scripts do what)
 * - How to make the AV move with way points, how does the data logging work?
+* - Decide where the simulation takes place. Below is a picture with different locations for the parking lot and cycling path.
 
 
-<img width="905" alt="image" src="https://github.com/user-attachments/assets/0f358c35-339a-4323-8b36-fe6aa197b24b">
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/df4599b2-e48b-44ad-9d92-3a551e22a5de">
+
