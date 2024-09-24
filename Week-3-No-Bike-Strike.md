@@ -10,3 +10,4 @@ Tasks:
 
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/df4599b2-e48b-44ad-9d92-3a551e22a5de">
 
+* - Found how to put in waypoints for the car to drive in the experiment. It is under experimentdefinitions > AICarTracks and then double click traffic circuit. on the left you should now have different waypoints which the autonomous car should take.
