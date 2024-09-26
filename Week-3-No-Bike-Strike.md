@@ -32,3 +32,13 @@ Figuring out rigidbody and capsule colliders to add to the bike to make it inter
 
 KEY "E" & "Q" turn on vehicle indicators<br>
 Adding 2D Objects to the Playable world (Bike lanes) works now. (2D Object > Sprite) -> Alex
+
+<br>
+Bike can now move in the world and has rotating wheel and steering that turns. Bike can furthermore fall down if it is hit hard enough. Still do not know how the bike can be added to the menu. Now works by taking over the camera of the car and I am quite sure that the bike will always move even if the camera is situated in the car. We should find out how we could add it to the menu and make it one option without it moving when not active. The videos below show how the bike works.
+
+
+https://github.com/user-attachments/assets/732cc925-c7e5-4c81-b3ff-9752adeb528d
+
+
+https://github.com/user-attachments/assets/68215c94-422c-40e3-93f1-4e3cc4b0e8fc
+
