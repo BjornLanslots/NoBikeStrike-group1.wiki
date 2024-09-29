@@ -27,6 +27,9 @@
 Bike Lanes
 The urban environment for the experience now features bike lanes on all urban roads and intersections. New textures and materials were added, and the roads have been updated with the new material. The new assets are based on existing assets.
 
+<img width="530" alt="Screenshot 2024-09-29 at 18 16 50" src="https://github.com/user-attachments/assets/fc4534ab-bc17-4c7f-adf9-ef4845c420f4">
+
+
 ***
 
 <br>
