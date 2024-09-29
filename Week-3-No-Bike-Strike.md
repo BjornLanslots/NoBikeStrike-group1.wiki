@@ -1,7 +1,7 @@
-* - Scenario Ideas*
-* - Adding Bike Physics*
-* - Adding Bike Lanes*
-* - Data Logging & Waypoints*
+* - Scenario Ideas
+* - Adding Bike Physics
+* - Adding Bike Lanes
+* - Data Logging & Waypoints
 
 ***
 * - Decide where the simulation takes place. Below is a picture with different locations for the parking lot and cycling path.
