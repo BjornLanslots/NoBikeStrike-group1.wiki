@@ -1,7 +1,7 @@
 * - Scenario Ideas*
 * - Adding Bike Physics*
 * - Adding Bike Lanes*
-* - Data Logging*
+* - Data Logging & Waypoints*
 
 ***
 
