@@ -1,16 +1,9 @@
-Tasks:
-
-* - Determine where on map the scenario should happen and what exactly should happen.
-* - Try to solve multiplayer issues (-> ASK Q&A; @Ian)
-* - Make the bike move (look at which scripts do what)
-* - Add bike lane (@Alex is trying to get it done)
-* - How to make the AV move with way points, how does the data logging work?
-
-<br>
-<br>
-
-
 * - Scenario Ideas*
+* - Adding Bike Physics*
+* - Adding Bike Lanes*
+* - Data Logging*
+
+
 
 ![IMG_1984](https://github.com/user-attachments/assets/7a77fc83-8cfe-43ad-960c-4763d728cfeb)
 > Arguments: Faster Speeds, predictability of cyclist lower, bigger impact, less alternatives: -> AV slows down, or continues; How would AV passengers feel?; Cyclists who ignore traffic rules, rules of right of way
@@ -25,7 +18,7 @@ Tasks:
 
 * - Found how to put in waypoints for the car to drive in the experiment. It is under experimentdefinitions > AICarTracks and then double click traffic circuit. on the left you should now have different waypoints which the autonomous car should take.
 
-<br>
+<br><br>
 Bike Lanes
 The urban environment for the experience now features bike lanes on all urban roads and intersections. New textures and materials were added, and the roads have been updated with the new material. The new assets are based on existing assets.
 
