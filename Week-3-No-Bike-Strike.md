@@ -4,6 +4,9 @@
 * - Data Logging & Waypoints*
 
 ***
+* - Decide where the simulation takes place. Below is a picture with different locations for the parking lot and cycling path.
+
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/df4599b2-e48b-44ad-9d92-3a551e22a5de">
 
 ![IMG_1984](https://github.com/user-attachments/assets/7a77fc83-8cfe-43ad-960c-4763d728cfeb)
 > Arguments: Faster Speeds, predictability of cyclist lower, bigger impact, less alternatives: -> AV slows down, or continues; How would AV passengers feel?; Cyclists who ignore traffic rules, rules of right of way
@@ -12,9 +15,6 @@
 ![IMG_1985](https://github.com/user-attachments/assets/ac0e9130-3950-40f1-a2bb-ec823a989e8f)
 > Arguments: Lower speed scenario, how are things done currently? -> Rear lights, guidance lines on the floor; -> how would cyclists react? 
 <br>
-* - Decide where the simulation takes place. Below is a picture with different locations for the parking lot and cycling path.
-
-<img width="905" alt="image" src="https://github.com/user-attachments/assets/df4599b2-e48b-44ad-9d92-3a551e22a5de">
 
 
 ***
