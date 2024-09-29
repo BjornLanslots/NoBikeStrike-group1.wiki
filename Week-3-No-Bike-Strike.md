@@ -3,7 +3,7 @@
 * - Adding Bike Lanes*
 * - Data Logging*
 
-
+***
 
 ![IMG_1984](https://github.com/user-attachments/assets/7a77fc83-8cfe-43ad-960c-4763d728cfeb)
 > Arguments: Faster Speeds, predictability of cyclist lower, bigger impact, less alternatives: -> AV slows down, or continues; How would AV passengers feel?; Cyclists who ignore traffic rules, rules of right of way
@@ -16,19 +16,27 @@
 
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/df4599b2-e48b-44ad-9d92-3a551e22a5de">
 
+
+***
+
 * - Found how to put in waypoints for the car to drive in the experiment. It is under experimentdefinitions > AICarTracks and then double click traffic circuit. on the left you should now have different waypoints which the autonomous car should take.
+
+***
 
 <br><br>
 Bike Lanes
 The urban environment for the experience now features bike lanes on all urban roads and intersections. New textures and materials were added, and the roads have been updated with the new material. The new assets are based on existing assets.
 
+***
+
 <br>
 Vehicle Functions
 KEY "E" & "Q" turn on vehicle indicators<br>
 
+***
+
 <br>
 Figuring out rigidbody and capsule colliders to add to the bike to make it interact with the environment. Adding scripts to give controls to move the bike.
-
 
 
 <br>
