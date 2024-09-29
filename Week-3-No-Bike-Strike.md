@@ -29,9 +29,12 @@ Tasks:
 Figuring out rigidbody and capsule colliders to add to the bike to make it interact with the environment. Adding scripts to give controls to move the bike.
 
 <br>
+Bike Lanes
+The urban environment for the experience now features bike lanes on all urban roads and intersections. New textures and materials were added, and the roads have been updated with the new material. The new assets are based on existing assets.
 
+<br>
+Vehicle Functions
 KEY "E" & "Q" turn on vehicle indicators<br>
-Adding 2D Objects to the Playable world (Bike lanes) works now. (2D Object > Sprite) -> Alex
 
 <br>
 Bike can now move in the world and has rotating wheel and steering that turns. Bike can furthermore fall down if it is hit hard enough. Still do not know how the bike can be added to the menu. Now works by taking over the camera of the car and I am quite sure that the bike will always move even if the camera is situated in the car. We should find out how we could add it to the menu and make it one option without it moving when not active. The videos below show how the bike works.
