@@ -52,8 +52,8 @@ https://github.com/user-attachments/assets/732cc925-c7e5-4c81-b3ff-9752adeb528d
 https://github.com/user-attachments/assets/68215c94-422c-40e3-93f1-4e3cc4b0e8fc
 
 ***
-***
 
-<br><br>
+
+***
 - Data logging.
 We also looked at how we can access the data that is logged during the game. We were able to import te data in Excel and make plots based on this data. The next step is to figure out how to log data of the cyclist and what data we want to analyse (e.g. speed, position, eye contact, etc.)
