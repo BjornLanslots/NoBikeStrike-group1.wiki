@@ -8,7 +8,7 @@ So far, the non-numerical data cannot be plotted yet (blinkers_on, eye_contact, 
 
 <br>
 
-**- Camera views (done) + **
+** Camera views (done) **
 
 <br>
 
