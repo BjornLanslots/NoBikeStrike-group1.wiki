@@ -14,7 +14,7 @@ So far, the non-numerical data cannot be plotted yet (blinkers_on, eye_contact, 
 
 **- Scenario Building**
      - Woonerf Situation: > Narrow street (AV and cyclist cannot pass, but there is gap for the AV between parked cars; -> How does the AV indicate that it will evade the cyclist there)
-     - Build Woonerf Situation: The Woonerf Scenario was built in a regular street, with changed street surface materials, and stationary cars placed on the street. Next up will be a test of waypoints for the AV.
+     - Build Woonerf Situation: The Woonerf Scenario was built in a regular street, with changed street surface materials, and stationary cars placed on the street. Next up will be a test of waypoints for the AV. The initial scenario with the bike lanes was disregarded in favor of this new situation. We believe that this scenario will focus on the time-critical characteristic better.
 
 <img width="617" alt="Screenshot 2024-10-04 at 15 19 30" src="https://github.com/user-attachments/assets/c0f5cab8-aaba-48b3-873d-b70df186af42">
 
