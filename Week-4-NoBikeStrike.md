@@ -9,6 +9,7 @@ So far, the non-numerical data cannot be plotted yet (blinkers_on, eye_contact, 
 <br>
 
 **- Camera views (done) + **
+
 <br>
 
 **- Scenario (ToDo)**
@@ -18,6 +19,7 @@ So far, the non-numerical data cannot be plotted yet (blinkers_on, eye_contact, 
 <img width="617" alt="Screenshot 2024-10-04 at 15 19 30" src="https://github.com/user-attachments/assets/c0f5cab8-aaba-48b3-873d-b70df186af42">
 
 <br>
+
 **AV messages -> currently shown manually**
 -> How to add and display different images ( Rohan )
 
