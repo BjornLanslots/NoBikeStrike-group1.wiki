@@ -7,8 +7,10 @@ So far, the non-numerical data cannot be plotted yet (blinkers_on, eye_contact, 
      - Data Logging -> Import -> Automate plots -> Eye-Contact / Indicator / Lights (non-numerical data)
 
 <br>
+
 **- Camera views (done) + **
 <br>
+
 **- Scenario (ToDo)**
      - Woonerf Situation: > Narrow street (AV and cyclist cannot pass, but there is gap for the AV between parked cars; -> How does the AV indicate that it will evade the cyclist there)
      - Build Woonerf Situation: The Woonerf Scenario was built in a regular street, with changed street surface materials, and stationary cars placed on the street. Next up will be a test of waypoints for the AV.
