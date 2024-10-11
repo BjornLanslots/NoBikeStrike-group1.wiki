@@ -3,4 +3,9 @@
 ![Schermafbeelding 2024-10-11 152403](https://github.com/user-attachments/assets/9763d374-8df6-48a9-bba7-b4bea8035ed2)
 
 
-** Data Logging **
+* Data Logging
+The Matlab code has been expanded to work with boolean values. Now, more research needs to be done to log new extra data when playing the game, but it is still discussed whether this is needed, because we may be able to draw sufficient conclusions based on the current data that is being logged. Also, we thought it would be a good idea to be able to plot the player's path during the simulation. Therefore, the Matlab code is now able to plot the player paths, as shown below. 
+
+![pedestrianpath](https://github.com/user-attachments/assets/4a921434-5133-4eaf-958d-8bed81b96f4b)
+
+- However, now that the bicycle is correctly implemented into the game, the data conversion to csv is no longer working for this role. Since this is very important, this problem has to be solved first.
