@@ -9,3 +9,6 @@ The Matlab code has been expanded to work with boolean values. Now, more researc
 ![pedestrianpath](https://github.com/user-attachments/assets/4a921434-5133-4eaf-958d-8bed81b96f4b)
 
 - However, now that the bicycle is correctly implemented into the game, the data conversion to csv is no longer working for this role. Since this is very important, this problem has to be solved first.
+
+
+- After the bike was set up correctly, the AV spawn and waypoints could have been added. An issue of sudden acceleration or deceleration of the AV still occurs, though will be fixed shortly. Vehicle dynamics need to work precisely due to the narraw environment of our Woonerf-Bike scenario.
