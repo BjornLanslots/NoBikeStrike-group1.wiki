@@ -9,7 +9,7 @@ WEEK | In - Class Topic | Objective until date | Tasks until date
 2 [0920](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-2-No-Bike-Strike) |   |  Create Driving Scenarios around mobility  |  
 3 [0927](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-3-No-Bike-Strike) |   |  Momentum (no tutorium) |  
 4 1004 |   |  Safety and Security (introduce something gone wrong) |  
-5 [1011] |(https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-5)  |  Apply Safety Measures to the car's behavior |  
+5 [1011](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-5)  |  Apply Safety Measures to the car's behavior |  
 6 1018 |   |  Add other traffic of various types |  
 7 1025 | DEMO DAY |   |  
 
