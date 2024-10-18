@@ -8,5 +8,9 @@ What still needs to be done:
 - Record video > Team Activity
 - Align on what we would like to show at demo day > Team Activity
 - eHMI: Fix bugs, -> Align on what should be on it > should be done until Tuesday
-- Tracking & Logging: @bjorn? -> Ian experiments with potential fix.
+
+- Tracking & Logging: bjorn (-> Ian experiments with potential fix).
+ This week, different solutions were tried to log and convert the bicycle data to csv, so that we can draw conclusions based on this data. According to Pavlo, our bicycle was not implemented in the Networking manager. Therefore, when trying to convert the binLog to csv, it would give an error, because it expected to get data from the car that we removed. However, we did not manage to add the bicycle to the Networking manager. Then, we looked into other ways to convert binLog to csv files. However, there are countless binLog file types. Therefore, it is impossible to convert the file in an online converter. This Friday during the class session, we tried it again based on Pavlo's inputs, but now the binLog files are not logged for the bicycle, so there is nothing to convert anymore. Maybe the best option now is to record different gameplays for the scenario, and analyse the video. Maybe we could even program visual effects for button presses so that we can track the cyclist's actions in the video.
+
+
 - Add a button that people can press if they feel unsafe.
