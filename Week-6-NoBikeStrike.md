@@ -9,3 +9,4 @@ What still needs to be done:
 - Align on what we would like to show at demo day > Team Activity
 - eHMI: Fix bugs, -> Align on what should be on it > should be done until Tuesday
 - Tracking & Logging: @bjorn? -> Ian experiments with potential fix.
+- Add a button that people can press if they feel unsafe.
