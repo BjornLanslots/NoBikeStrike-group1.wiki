@@ -1,5 +1,4 @@
-
-
+**Topics Week 3 NoBikeStrike**
 * - Scenario Ideas
 * - Adding Bike Physics
 * - Adding Bike Lanes
