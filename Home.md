@@ -6,11 +6,11 @@ Every Week will feature an individual page.
 WEEK | In - Class Topic | Objective until date | Tasks until date
 -- | -- | -- | --
 1 [0913](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-1-NoBikeStrike) | Human-Machine | Tech - SetUpCase Description |  
-2 [0920](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-2-No-Bike-Strike) |   |  Create Driving Scenarios around mobility  |  
-3 [0927](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-3-No-Bike-Strike) |   |  Momentum (no tutorium) |  
-4 [1004](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-4-NoBikeStrike) |   |  Safety and Security (introduce something gone wrong) |  
-5 [1011](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-5) |   |  Apply Safety Measures to the car's behavior |  
-6 [1018](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-6-NoBikeStrike) |   |  Add other traffic of various types |  
+2 [0920](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-2-No-Bike-Strike) | Mobility  |  Create Driving Scenarios around mobility  |  
+3 [0927](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-3-No-Bike-Strike) | Traffic  |  Momentum (no tutorium) |  
+4 [1004](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-4-NoBikeStrike) | Safety & Security |  Safety and Security (introduce something gone wrong) |  
+5 [1011](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-5) | Law & Liability  |  Apply Safety Measures to the car's behavior |  
+6 [1018](https://github.com/BjornLanslots/NoBikeStrike-group1/wiki/Week-6-NoBikeStrike) | Acceptance  |  Add other traffic of various types |  
 7 1025 | DEMO DAY |   |  
 
 </div></b>
