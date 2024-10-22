@@ -1,7 +1,7 @@
 **Topics Week 4 NoBikeStrike**
 * Data Logging 
-* Camera views (done)
-* Scenario Building
+* Camera views fix
+* Scenario Building -> Decision for Woonerf Location
 * AV messages
 * Issue: Making bikes visible
 
@@ -37,4 +37,26 @@ We have run into the problem that we cannot add the bike as a playable option an
 
 - Things going wrong in our project
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 4 NoBikeStrike Topics</title>
+</head>
+<body>
+
+    <h2><strong>Topics Week 4 NoBikeStrike</strong></h2>
+    <ul>
+        <li>Data Logging</li>
+        <li>Camera views fix</li>
+        <li>Scenario Building -> Decision for Woonerf Location</li>
+        <li>AV messages</li>
+        <li>Issue: Making bikes visible</li>
+    </ul>
+
+    <h3><strong>- Data Logging (Done)</strong></h3>
+    <p>A Matlab script is made to plot the recorded data during the game (positions, speeds, rotations, etc.). To plot these things, the BinLog file needs to be converted to a csv by starting the game and choosing "Convert log to csv". The name of the csv file then needs to be inputted in the script, and plots are made.</p>
+    <p><img src="https://github.com/user-attachments/assets/60c3dd81-40ff-4c5a-b459-0a3569082ed9" alt="fig"></p>
+    <p>So far, the non-numerical data cannot be plotted yet (blinkers_on, eye
 
