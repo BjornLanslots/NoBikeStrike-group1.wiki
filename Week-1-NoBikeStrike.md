@@ -1,5 +1,3 @@
-Written on 0913
-
 **Topics Week 1 NoBikeStrike**
 - Case Selection: Focus 
 - Software Setup: Download, install and run unity with the github, test push & pull
