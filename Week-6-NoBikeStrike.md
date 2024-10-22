@@ -11,7 +11,8 @@
 
 * Tech Support: Make AV follow waypoints and speed instructions. Mostly bug fixes and removing hard-coded triggers. Also adjustment of accelerations, sets of speeds and testing. (Took much longer than we expected and had more problems then expected)
 
-* Improve Scenario: Added objects to Woonerf Street to make it feel more realistic. Added a second curve to improve "woonerf" feeling, and reduce the long line of sight for cars to reduce perceived acceptable speeds.
+* Improve Scenario: Added objects to Woonerf Street to make it feel more realistic. Added a second curve to improve "woonerf" feeling, and reduce the long line of sight for cars to reduce perceived acceptable speeds. <img width="616" alt="Screenshot 2024-10-22 at 21 54 56" src="https://github.com/user-attachments/assets/5b927a6a-ec70-4b69-8c70-826fcaf9fd81">
+
 
 * Optimize Vehicle Path: The vehicle path was updated to steer through the scenario without any issues. For that, waypoint angles and speed setting needed to be finetuned.
 
