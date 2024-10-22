@@ -1,8 +1,8 @@
 **Topics Week 3 NoBikeStrike**
-* Scenario Ideas
+* Detailed Scenario Ideas
 * Adding Bike Physics
 * Adding Bike Lanes
-* Data Logging & Waypoints
+* Data Logging & Waypoints for the AV
 
 ***
 * - Decide where the simulation takes place. We would like to build a scenario that focuses on interactions between cyclists and AVs. The higher speed of the cyclist in comparison with the pedestrian create a more critical scenario. Below is a picture with different locations for the parking lot and cycling path, and there are 2 drawings indicating arguments for and against a scenario
