@@ -1,6 +1,4 @@
-Welcome to the NoBikeStrike (Group 1) wiki page!
-
-Every Week features an individual page highlighting the most important progress and struggles.
+Welcome to the NoBikeStrike (Group 1) wiki page! Every Week features an individual page highlighting the most important progress and struggles.
 <br>
 
 <img width="619" alt="Screenshot 2024-10-22 at 21 41 34" src="https://github.com/user-attachments/assets/233f1b08-8a23-4edb-9065-4e3c1a38d841">
