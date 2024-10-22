@@ -5,6 +5,10 @@
 * AV messages
 * Issue: Making bikes visible
 
+
+***
+
+
 **- Data Logging (Done)**
 A Matlab script is made to plot the recorded data during the game (positions, speeds, rotations, etc.). To plot these things, the BinLog file needs to be converted to a csv by starting the game and choosing "Convert log to csv". The name of the csv file then needs to be inputted in the script, and plots are made. 
 ![fig](https://github.com/user-attachments/assets/60c3dd81-40ff-4c5a-b459-0a3569082ed9)
