@@ -1,3 +1,5 @@
+-Data Logging
+
 - Tech Support: Make AV follow waypoints and speed instructions. Mostly bug fixes and removing hard-coded speeds. Also adjustment of accelerations, sets of speeds and testing. (Took much longer than we expected)
 
 - Improve Scenario: Added objects to Woonerf Street to make it feel more realistic. Added a second curve to improve "woonerf" feeling, and reduce the long line of sight for cars to reduce perceived acceptable speeds.
