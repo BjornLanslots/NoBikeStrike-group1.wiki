@@ -2,6 +2,9 @@
 
 - Improve Scenario: Added objects to Woonerf Street to make it feel more realistic. Added a second curve to improve "woonerf" feeling, and reduce the long line of sight for cars to reduce perceived acceptable speeds.
 
+- Optimize Vehicle Path: The vehicle path was updated to steer through the scenario without any issues. For that, waypoint angles and speed setting needed to be finetuned.
+
+
 What still needs to be done:
 - Optimize Vehicle Path (Alex)
 - Add trigger of AV waiting for cyclist to pass (Alex) > Team Activity
