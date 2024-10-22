@@ -1,5 +1,6 @@
 **Topics Week 5 NoBikeStrike**
 * Implemented changes to the bike and spawning system
+* Data Logging
 
 
 
