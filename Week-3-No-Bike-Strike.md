@@ -20,7 +20,7 @@
 
 ***
 
-* Waypoints: We've discovered how to add and change waypoints for the car to drive in the experiment. It is under experimentdefinitions > base and then double traffic circuit. on the left you should now have different waypoints which the autonomous car should take. The AV will follow the speed and acceleration of the waypoints, as long as the triggers are active.
+*Waypoints: We've discovered how to add and change waypoints for the car to drive in the experiment. It is under experimentdefinitions > base and then double traffic circuit. on the left you should now have different waypoints which the autonomous car should take. The AV will follow the speed and acceleration of the waypoints, as long as the triggers are active.
 
 ***
 
@@ -43,9 +43,6 @@
 https://github.com/user-attachments/assets/732cc925-c7e5-4c81-b3ff-9752adeb528d
 
 https://github.com/user-attachments/assets/68215c94-422c-40e3-93f1-4e3cc4b0e8fc
-
-***
-
 
 ***
 * Data logging: We also looked at how we can access the data that is logged during the game. We were able to import te data in Excel and make plots based on this data. The next step is to figure out how to log data of the cyclist and what data we want to analyse (e.g. speed, position, eye contact, etc.)
