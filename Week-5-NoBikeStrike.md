@@ -5,8 +5,7 @@
 
 
 -Implemented changes to the bike and spawning system. This fixed many problems and solved the problem that the bike was just put in there and not spawned in. It now is still put in there differently, as it is put in there instead of the manual car, so this is not an option anymore, but the bike now is. This should also solve the visibility problems and has solved the camera problem, as the camera is now added to the bike directly instead of being linked to it. The setup of the "woonerf" was unfortunately lost because of merging difficulties and some bugs, so this is going to be rebuilt and will most likely be ready by next week. This would mean that we would have most of the problem setup by next week and would be ready to test the scenario and see if we could fine tine the scenario and would be able to look how we would record the required data. The tutorial has been really useful in getting to this point, as until now, we have been stuck at basically the same thing for almost a week, which was solved with Pavlo Bazilinskyy within 10 minutes, so more tuturials would help.
-* -
-![Schermafbeelding 2024-10-11 152403](https://github.com/user-attachments/assets/9763d374-8df6-48a9-bba7-b4bea8035ed2)
+-![Schermafbeelding 2024-10-11 152403](https://github.com/user-attachments/assets/9763d374-8df6-48a9-bba7-b4bea8035ed2)
 
 
 -Data Logging
