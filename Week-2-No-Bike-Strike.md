@@ -18,10 +18,10 @@ While discovering Unity's features, we tried adding a bicycle to the project. We
 
 _Issue: Add script to make it moveable instead of static_
 
-- Set Up Multi-Player Session
+**- Set Up Multi-Player Session:**
 As mentioned above, we tried out the multiplayer feature in the game. So far, it is only working with two laptops. The issue is quite odd because it does not work anymore when the host and client swap positions. We tried different solutions such as trying all the IP addresses that we could find on our laptops and making sure that our Unity projects were identical, but the client did not connect to the host.
 
 
-Next Steps:
+**Next Steps:**
 * -> Create a scenario, what exactly happens, and what location: 
 * -> Make bicycle move
