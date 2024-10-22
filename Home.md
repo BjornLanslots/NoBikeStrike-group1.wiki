@@ -1,6 +1,6 @@
-Welcome to the NoBikeStrike (Group 1) wiki!
+Welcome to the NoBikeStrike (Group 1) wiki page!
 
-Every Week will feature an individual page.
+Every Week features an individual page highlighting the most important progress and struggles.
 
 <b id="docs-internal-guid-e66a4aa5-7fff-7c9f-f6f1-bb0f3f881e03" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
 WEEK | In - Class Topic | Objective until date |
