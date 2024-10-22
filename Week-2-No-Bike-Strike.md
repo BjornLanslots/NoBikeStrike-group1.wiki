@@ -1,5 +1,3 @@
-Written on 0920
-
 **Topics Week 2 NoBikeStrike**
 * Gain more experience in Unity
 * Add Bicycle to Unity
