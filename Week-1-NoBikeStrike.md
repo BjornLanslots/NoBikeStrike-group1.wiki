@@ -4,6 +4,10 @@
 - Group Alignment & Get2Know
 - ReadMe Files
 
+
+***
+
+
 Case Selection: We decided to focus on cyclist-AV interactions. We strive to dive deeper into how AVs should communicate their actions and their sensing status (e.g. cyclists spotted) to the cyclists. Cyclists do represent a vulnerable yet fast group of road users, that heavily rely on human interactions to navigate through cities. Adding essentially "robot vehicles" requires them to give cyclists clear messages of weather they have been sensed and respected in the decision making process of AVs.
 
 Software Setup: We downloaded unity hub, the correct unity version, github and forked the original repository. We have managed to set up a common repository where we all can push and pull.
