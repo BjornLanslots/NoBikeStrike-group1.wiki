@@ -1,8 +1,8 @@
 **Topics Week 7 NoBikeStrike**
 * Optimize Vehicle Path
 * Record video > Team Activity
-* eHMI: Fix bugs, -> Align on what should be on it > should be done until Tuesday
-* Align on what we would like to show at demo day > Team Activity > Wednesday
+* eHMI: Add signs and fix bugs
+* Align for Demo Day
 ***
 
 * Optimize Vehicle Path
